@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f2f5;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#count {
+  font-size: 48px;
+  margin: 20px 0;
+  color: #333;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+
+/* General */
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #eee;
+}
+.menu {
+  display: flex;
+  gap: 20px;
+}
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+.card {
+  flex: 1;
+  padding: 30px;
+  background: #ddd;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Product Grid */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.product {
+  background: #ccc;
+  padding: 40px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Responsive Navbar */
+.responsive-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eee;
+  padding: 15px 20px;
+}
+.responsive-nav nav {
+  display: flex;
+  gap: 15px;
+}
+.responsive-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+@media (max-width: 600px) {
+  .responsive-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .responsive-nav nav {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
